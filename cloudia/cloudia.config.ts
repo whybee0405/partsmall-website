@@ -11,6 +11,11 @@ const config: CloudiaConfig = {
       'www.parts-mall.co.za'
     ]
   },
+  // From 2.x: the name the dashboard shows and the From name of form emails. 1.x ignores it.
+  brand: {
+    name: 'Parts-Mall Africa',
+    emailFromName: 'Parts-Mall Africa'
+  },
   dashboard: {
     theme: 'classic',
     mode: 'system',
