@@ -88,7 +88,7 @@ export function EnquiryForm({
         }),
       })
       if (!res.ok) throw new Error(String(res.status))
-      trackEnquiryAnalytics()
+      trackEnquiryAnalytics({ form: type, branch: branchSlug || 'head-office' })
       setState('done')
       form.reset()
     } catch {

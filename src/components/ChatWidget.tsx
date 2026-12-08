@@ -153,7 +153,7 @@ export function ChatWidget() {
                   {m.branches && m.branches.length > 0 && (
                     <ul className="mt-3 space-y-2">
                       {m.branches.map((b) => (
-                        <li key={b.slug} className="rounded-[var(--radius-base)] border border-hairline-strong bg-card p-2.5">
+                        <li key={b.slug} data-cloudia-branch={b.slug} className="rounded-[var(--radius-base)] border border-hairline-strong bg-card p-2.5">
                           <p className="text-[0.85rem] font-semibold text-ink">
                             {b.name}
                             {typeof b.km === 'number' && (

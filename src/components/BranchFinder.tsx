@@ -191,6 +191,7 @@ export function BranchFinder({
           {results.map((b) => (
             <li
               key={b.slug}
+              data-cloudia-branch={b.slug}
               className="group grid gap-3 border-b border-hairline py-4 transition-colors hover:bg-card md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:gap-6"
             >
               <div className="min-w-0">

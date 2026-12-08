@@ -117,7 +117,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           }}
         />
       </head>
-      <body className="min-h-[100dvh] antialiased">
+      {/* Contact links and enquiries are credited to head office unless a branch
+          context nearer the link (data-cloudia-branch="<slug>") overrides it. */}
+      <body className="min-h-[100dvh] antialiased" data-cloudia-branch="head-office">
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[var(--radius-base)] focus:bg-navy-900 focus:px-4 focus:py-3 focus:text-on-navy"

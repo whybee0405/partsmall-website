@@ -82,7 +82,9 @@ export default async function BranchPage({
   }
 
   return (
-    <>
+    // Every WhatsApp, phone and email click on this page (contact_click) carries
+    // this branch, so CMS Analytics can break contacts down per branch.
+    <div data-cloudia-branch={branch.slug}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -248,6 +250,6 @@ export default async function BranchPage({
           </aside>
         </div>
       </section>
-    </>
+    </div>
   )
 }
